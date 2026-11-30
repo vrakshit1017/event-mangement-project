@@ -1,0 +1,4 @@
+Student Name: Aarav Sharma
+Roll Number: 24
+Class: 10-B
+Marks: 92
