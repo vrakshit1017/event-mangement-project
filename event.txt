@@ -1,0 +1,4 @@
+Event Name: Annual Tech Fest
+Event ID: EVT101
+Event Date: 2026-12-15
+Venue: Main Auditorium
